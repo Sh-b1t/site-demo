@@ -10,7 +10,7 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background: white;
+    background: green;
     padding: 15px;
     border-radius: 8px;
   }
