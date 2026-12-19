@@ -25,7 +25,11 @@ body {
   }
    
   section {
+<<<<<<< HEAD
     background: rgb(119, 78, 78);
+=======
+    background: green;
+>>>>>>> a947eb455932eb5c0c2bc0b0f395089c5f6de7c0
     padding: 20px;
     margin-top: 20px;
     border-radius: 8px;
